@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hocine // Retro Unit</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-grid" aria-hidden="true"></div>
+    <div class="app-frame" role="presentation">
+        <header class="app-frame__header">
+            <div class="app-frame__indicator" aria-hidden="true">
+                <span class="indicator-led"></span>
+            </div>
+            <div class="app-frame__title" role="heading" aria-level="1">HOCINE // RETRO UNIT</div>
+            <div class="app-frame__controls" aria-hidden="true">
+                <span class="control-dot"></span>
+                <span class="control-dot"></span>
+                <span class="control-dot"></span>
+            </div>
+        </header>
+
+        <main class="terminal" role="main" aria-label="Hocine AI terminal">
+            <header class="terminal__header">
+                <h2 class="terminal__title">Hocine AI Mode</h2>
+                <div class="terminal__status" role="status" aria-live="polite">
+                    <span class="status-led" aria-hidden="true"></span>
+                    <span class="status-label">ONLINE</span>
+                </div>
+            </header>
+
+            <section class="terminal__viewport" aria-live="off">
+                <div class="terminal__log" aria-live="polite">
+                    <p><span class="prompt">BOOT&gt;</span> Initializing subsystems <span class="ellipsis">...</span> <span class="accent">done</span></p>
+                    <p><span class="prompt">NET&gt;</span> Link established <span class="ellipsis">...</span> <span class="accent">encrypted</span></p>
+                    <p><span class="prompt">SYS&gt;</span> Loading user profile <span class="ellipsis">...</span> <span class="accent">hocine</span></p>
+                    <p><span class="prompt">TIP&gt;</span> You can ask about projects, skills, or contact info.</p>
+                </div>
+
+                <form class="terminal__form" autocomplete="off" novalidate>
+                    <label class="sr-only" for="terminal-input">Terminal command</label>
+                    <div class="terminal__input-row">
+                        <span class="prompt" aria-hidden="true">$</span>
+                        <input
+                            class="terminal__input-field"
+                            id="terminal-input"
+                            name="terminal-input"
+                            type="text"
+                            placeholder="Type a command..."
+                            autocomplete="off"
+                            autocorrect="off"
+                            autocapitalize="none"
+                            spellcheck="false"
+                        />
+                    </div>
+                </form>
+            </section>
+
+            <aside class="terminal__commands" aria-hidden="true">
+                <h3 class="terminal__commands-title">Available Commands</h3>
+                <ul class="terminal__commands-list">
+                    <li><span class="prompt">projects</span> // Explore recent client work and experiments</li>
+                    <li><span class="prompt">skills</span> // Review the core technical stack & tools</li>
+                    <li><span class="prompt">contact</span> // Retrieve preferred communication channels</li>
+                    <li><span class="prompt">contrast</span> // Toggle high-contrast mode for sharper visibility</li>
+                    <li><span class="prompt">launch</span> // Jump to the immersive portfolio overview</li>
+                    <li><span class="prompt">clear</span> // Reset the terminal output buffer</li>
+                    <li><span class="prompt">help</span> // Display this quick reference at any time</li>
+                    <li><span class="prompt">commands</span> // Show or hide this overlay without touching the controls</li>
+                </ul>
+            </aside>
+        </main>
+
+        <footer class="terminal__footer" aria-label="Display controls">
+            <button class="terminal-button" data-action="power" aria-pressed="false">POWER</button>
+            <button class="terminal-button" data-action="commands" aria-pressed="false">COMMANDS</button>
+            <button class="terminal-button" data-action="contrast" aria-pressed="false">CONTRAST</button>
+        </footer>
+    </div>
+
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
